@@ -1,0 +1,5 @@
+# mediapipe dropped the legacy `solutions` API (mp_hands, drawing_utils,
+# drawing_styles) after 0.10.21, so it must stay pinned.
+# 0.10.21 requires numpy<2, which in turn rules out opencv-python 5.x.
+mediapipe==0.10.21
+opencv-python==4.11.0.86
